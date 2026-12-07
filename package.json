@@ -6,7 +6,7 @@
     "lowdb": "^8.0.0",
     "moment-timezone": "^0.6.6",
     "nodemailer": "^10.6.3",
-    "puppeteer-core": "^25.19.0",
+    "puppeteer-core": "^26.0.0",
     "user-agents": "^2.1.263"
   },
   "name": "kayak-search",
