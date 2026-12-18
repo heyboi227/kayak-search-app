@@ -3,7 +3,7 @@
     "@types/lowdb": "^2.0.3",
     "airport-timezone": "^1.1.1",
     "lodash": "^4.18.1",
-    "lowdb": "^8.0.2",
+    "lowdb": "^8.0.3",
     "moment-timezone": "^0.6.6",
     "nodemailer": "^10.6.7",
     "puppeteer-core": "^26.1.0",
