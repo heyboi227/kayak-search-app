@@ -7,7 +7,7 @@
     "moment-timezone": "^0.6.6",
     "nodemailer": "^10.6.7",
     "puppeteer-core": "^26.3.0",
-    "user-agents": "^2.1.277"
+    "user-agents": "^2.1.278"
   },
   "name": "kayak-search",
   "version": "1.0.0",
